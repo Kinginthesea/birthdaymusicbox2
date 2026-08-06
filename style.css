@@ -1,0 +1,43 @@
+body{
+    margin:0;
+    padding:0;
+}
+
+.hero{
+    position:relative;
+}
+
+.home-page{
+    width:100%;
+    height:auto;
+    display:block;
+}
+
+.play-button{
+
+    border: none;
+    padding: 0;
+    background: none;
+    position:absolute;
+    top:47%;
+    left:50%;
+    width:80px;
+    cursor:pointer;
+
+}
+
+@media screen and (max-width:768px){
+.home-page{
+
+    content:url("images/mobile-home-page.png");
+
+}
+
+.play-button{
+
+    width:70px;
+    left:45%;
+    top:40%;
+
+}
+}

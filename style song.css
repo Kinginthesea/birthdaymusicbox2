@@ -1,0 +1,74 @@
+body{
+    margin:0;
+    padding:0;
+}
+
+.hero{
+    position:relative;
+}
+
+.song-page{
+    width:100%;
+    height:auto;
+    display:block;
+}
+
+.song-back{
+
+    border: none;
+    padding: 0;
+    background: none;
+    position:absolute;
+   
+    top:7%;
+
+    left:57%;
+
+    width:38%;
+
+    cursor:pointer;
+
+}
+
+.spotify{
+
+    border: none;
+    padding: 0;
+    background: none;
+    position:absolute;
+   
+    top:77%;
+
+    left:77%;
+
+    width:18%;
+
+    cursor:pointer;
+
+}
+
+@media screen and (max-width:768px){
+.song-page{
+
+    content:url("images/mobile-song-page.png");
+
+}
+
+.song-back{
+
+    top:40%;
+
+    left:15%;
+
+    width:65%;
+
+}
+
+.spotify{
+
+    top:70%;
+    left:62%;
+    width:140px;
+
+}
+}
